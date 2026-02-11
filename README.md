@@ -1,1 +1,1 @@
-# gizlilik_politikas-
+# gizlilik_politikası
